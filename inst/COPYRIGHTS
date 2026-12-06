@@ -1,0 +1,23 @@
+Bundled third-party data and their terms
+========================================
+
+Frankenplot's own code and documentation are under the licence stated in DESCRIPTION (GPL-3). The data below are
+bundled from third parties under their own terms, which continue to apply.
+
+inst/extdata/hotspots_snvs.txt, hotspots_inframes.txt, hotspots_splice_hg19.txt, hotspots_splice_hg38.txt
+  Lookup keys derived from Cancer Hotspots v2 (cancerhotspots.org; Chang et al., Cancer Discovery 2018,
+  doi:10.1158/2159-8290.CD-17-0321), distributed under the Open Database License (ODbL) v1.0,
+  https://opendatacommons.org/licenses/odbl/1-0/. Attribution: "Contains information from Cancer Hotspots
+  (cancerhotspots.org), made available under the ODbL." The keys are a derived, reduced extract; any further
+  redistribution of a database derived from them must keep this attribution and the ODbL terms.
+
+inst/extdata/default_genes.tsv
+  Gene symbols built by data-raw/default_genes.R from:
+  - CIViC (civicdb.org; Griffith et al., Nature Genetics 2017, doi:10.1038/ng.3774), nightly release of 2026-11-17.
+    CIViC data are dedicated to the public domain under CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/.
+  - IntOGen (intogen.org; Martinez-Jimenez et al., Nature Reviews Cancer 2020, doi:10.1038/s41568-020-0290-x),
+    Compendium of Cancer Genes from IntOGen-Drivers-20240920, CC0 1.0.
+  - Driverspec, build 2026-12-04f, copyright 2026 Markus Mayrhofer, made available under the Open Database License
+    (ODbL) v1.0, https://opendatacommons.org/licenses/odbl/1-0/. Attribution: "Contains information from Driverspec,
+    made available under the ODbL." The gene symbols of its copy-number items are a derived, reduced extract; any
+    further redistribution of a database derived from them must keep this attribution and the ODbL terms.
